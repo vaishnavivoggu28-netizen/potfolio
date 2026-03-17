@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Vaishnavi | JavaScript Projects</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+/* ================= RESET ================= */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+/* ================= BODY ================= */
+body{
+    background: linear-gradient(135deg, #fdf1ec, #f7e6de);
+    color:#3a3a3a;
+}
+
+/* ================= NAVBAR ================= */
+nav{
+    position:fixed;
+    width:100%;
+    top:0;
+    background:#ffffffee;
+    padding:20px 10%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    box-shadow:0 4px 15px rgba(0,0,0,0.05);
+    z-index:1000;
+}
+
+.logo{
+    font-size:22px;
+    font-weight:600;
+    color:#e07a5f;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#6d6d6d;
+    font-weight:500;
+    transition:0.3s;
+}
+
+nav a:hover,
+nav a.active{
+    color:#e07a5f;
+}
+
+/* ================= HERO SECTION ================= */
+.hero{
+    padding:140px 10% 80px;
+}
+
+.hero-container{
+    max-width:800px;
+    margin:auto;
+}
+
+.hero-container h3{
+    text-align:center;
+    font-size:28px;
+    margin-bottom:40px;
+    color:#e07a5f;
+}
+
+/* ================= PROJECT CARDS ================= */
+.card{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    margin-bottom:25px;
+    box-shadow:0 15px 40px rgba(224,122,95,0.15);
+    transition:0.3s;
+    text-align:center;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card a{
+    text-decoration:none;
+    background:#e07a5f;
+    color:white;
+    padding:12px 30px;
+    border-radius:30px;
+    font-size:14px;
+    transition:0.3s;
+}
+
+.card a:hover{
+    background:#c8563c;
+}
+    </style>
+</head>
+<body>
+ <nav>
+    <h2 class="logo">Vaishnavi</h2>
+    <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+ </nav>
+  <section class="hero">
+
+    <div class="hero-container">
+      
+        <h3>JavaScriptCode</h3>
+        <div class = "card">
+            <a href="../portfolio.my.m/dynamicsJS/javascriptObject.html">Java</a>
+        </div>
+        <div class = "card">
+            <a href="../portfoliomy/studenttaskboard/index.html">StudentTaakBoard</a>
+        </div>
+        <div class="card">
+        <A href ="../portfoliomy/counter/index.html">Counter</A>
+       </div>
+
+       <div class="card">
+        <a href="../portfolio.my.m/javascriptcode/loginpage.html">Login</a>
+       </div>
+
+       <div class="card">
+        <a href="../portfoliomy/cointoss/index.html">cointoss</a>
+       </div>
+
+       <div class="card">
+        <a href ="../portfolio.my.m/animation/animation.html">Animation</a>
+       </div>
+
+       <div class="card">
+        <a href="../portfolio.my.m/jscalu/index.html">Calculator</a>
+       </div>
+
+       <div class="card">
+        <a href="../portfolio.my.m/changecolur/index.html">changecolor</a>
+       </div>
+
+      
+    </div>
+
+    <a class="back" href="projects.html">⬅ Back to Projects</a>
+</section>
+</body>
+</html>

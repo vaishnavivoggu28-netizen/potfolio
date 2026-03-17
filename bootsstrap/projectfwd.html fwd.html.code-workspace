@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../../projectfwd.html"
+		},
+		{
+			"path": ".."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "FWD"
+	}
+}

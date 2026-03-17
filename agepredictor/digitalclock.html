@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Clock</title>
+<style>
+body{
+    font-family: Arial;
+    text-align: center;
+    margin-top: 150px;
+    background-color: #f5f5f5;
+}
+
+#clock{
+    font-size: 50px;
+    color: blue;
+    border: 2px solid #ccc;
+    display: inline-block;
+    padding: 20px 40px;
+    border-radius: 10px;
+    background: white;
+}
+</style>
+
+</head>
+<body>
+
+<h1 id="clock"></h1>
+
+<script>
+
+setInterval(function(){
+
+let time = new Date();
+
+document.getElementById("clock").innerText =
+time.toLocaleTimeString();
+
+},1000);
+
+</script>
+
+</body>
+</html>
+

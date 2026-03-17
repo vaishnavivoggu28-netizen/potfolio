@@ -1,0 +1,43 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, rgb(111, 111, 232), #764ba2);
+    color: #333;
+    text-align: center;
+}
+
+.title {
+    color: white;
+    margin: 30px 0;
+}
+
+.main-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    width: 70%;
+    margin: auto;
+}
+
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.card h3 {
+    color: blue;
+    margin-bottom: 10px;
+    border-bottom: 2px solid blue;
+    padding-bottom: 5px;
+}
+
+.formula {
+    background: white;
+    padding: 12px;
+    border-left: 4px solid blue;
+    margin-top: 10px;
+    font-weight: bold;
+}

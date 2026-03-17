@@ -1,0 +1,99 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #ccd8fd; 
+}
+
+.profile-img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  margin-top: 20px;
+  object-fit: cover;
+  animation: zoom 3s;
+}
+
+.header-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+  background: linear-gradient(135deg, #f07979, #b7dcef);
+  color: white;
+  text-align: center;
+  padding: 50px;
+}
+
+nav {
+  background: #3f2e6a;
+  text-align: center;
+  padding: 12px;
+}
+
+nav a {
+  color: white;
+  margin: 15px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #aab6ff;
+}
+
+.box {
+  background: rgb(255, 255, 255);
+  margin: 20px;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(37, 30, 30, 0.1);
+  animation: zoom 2s;
+}
+
+footer {
+  background: #3c326b;
+  color: rgb(255, 255, 255);
+  text-align: center;
+  padding: 12px;
+}
+
+.fade-in {
+  animation: fade 3s;
+}
+
+.slide-in {
+  animation: slide 3s;
+}
+
+@keyframes fade {
+  from {opacity:0;}
+  to {opacity:1;}
+}
+
+@keyframes slide {
+  from {transform: translateY(30px);}
+  to {transform: translateY(0);}
+}
+
+@keyframes zoom {
+  from {transform: scale(0.9);}
+  to {transform: scale(1);}
+}
+
+@media (max-width:600px){
+  body{
+    background: lightblue;
+  }
+}
+
+@media (min-width:768px){
+  p{
+    font-size:18px;
+  }
+}
+
+@media (max-width:500px){
+  .hide-box{
+    display:none;
+  }
+}

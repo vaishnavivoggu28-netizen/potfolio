@@ -1,0 +1,296 @@
+/* ================= RESET ================= */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins', sans-serif;
+    background:#fff6f2;
+    color:#3a3a3a;
+    line-height:1.7;
+}
+
+/* ================= NAVBAR ================= */
+
+nav{
+    position:fixed;
+    width:100%;
+    top:0;
+    background:#ffffffcc;
+    backdrop-filter:blur(8px);
+    padding:20px 10%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    border-bottom:1px solid #f1d8cf;
+    z-index:1000;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:600;
+    color:#e07a5f;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+}
+
+nav ul li{
+    margin-left:30px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#6d6d6d;
+    font-weight:500;
+    transition:0.3s;
+}
+
+nav a:hover,
+nav a.active{
+    color:#e07a5f;
+}
+
+/* ================= HERO ================= */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:140px 10% 80px;
+    background:linear-gradient(to right,#fff6f2,#ffe8df);
+}
+
+.hero-container{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    max-width:1200px;
+    width:100%;
+}
+
+.hero-left h4{
+    letter-spacing:3px;
+    font-size:14px;
+    color:#b5838d;
+    margin-bottom:15px;
+}
+
+.hero-left h1{
+    font-size:52px;
+    margin-bottom:15px;
+    font-weight:600;
+}
+
+.hero-left span{
+    color:#e07a5f;
+}
+
+.hero-left h3{
+    color:#8e8e8e;
+    margin-bottom:20px;
+    font-weight:400;
+}
+
+.hero-left p{
+    max-width:520px;
+    margin-bottom:30px;
+    color:#5f5f5f;
+}
+
+/* ================= BUTTONS ================= */
+
+.hero-buttons a{
+    display:inline-block;
+    padding:12px 28px;
+    border-radius:40px;
+    text-decoration:none;
+    font-weight:500;
+    margin-right:15px;
+    transition:0.3s;
+}
+
+.btn-main{
+    background:#e07a5f;
+    color:white;
+}
+
+.btn-main:hover{
+    background:#d45d40;
+}
+
+.btn-outline{
+    border:2px solid #e07a5f;
+    color:#e07a5f;
+}
+
+.btn-outline:hover{
+    background:#e07a5f;
+    color:white;
+}
+
+/* ================= HERO IMAGE ================= */
+
+.hero-right img{
+    width:320px;
+    height:320px;
+    border-radius:25px;
+    object-fit:cover;
+    box-shadow:0 25px 50px rgba(0,0,0,0.08);
+}
+
+/* ================= GENERAL SECTIONS ================= */
+
+section{
+    padding:140px 10%;
+}
+
+section h2{
+    text-align:center;
+    margin-bottom:60px;
+    font-size:36px;
+    color:#e07a5f;
+}
+
+/* ================= CARDS ================= */
+
+.card{
+    background:white;
+    padding:35px;
+    border-radius:25px;
+    box-shadow:0 15px 40px rgba(0,0,0,0.05);
+    margin-bottom:30px;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+}
+
+/* ================= PROJECT CARDS ================= */
+
+.project-card{
+    background:#ffffff;
+    padding:35px;
+    border-radius:25px;
+    box-shadow:0 15px 40px rgba(224,122,95,0.15);
+    margin-bottom:30px;
+    transition:0.3s;
+}
+
+.project-card:hover{
+    transform:translateY(-8px);
+}
+
+.project-card h3{
+    margin-bottom:15px;
+    font-size:20px;
+}
+
+.project-card p{
+    margin-bottom:20px;
+    color:#666;
+}
+
+.project-card a{
+    text-decoration:none;
+    background:#e07a5f;
+    color:white;
+    padding:10px 22px;
+    border-radius:30px;
+    font-size:14px;
+    transition:0.3s;
+}
+
+.project-card a:hover{
+    background:#c8563c;
+}
+
+/* ================= CONTACT ================= */
+
+.section{
+    padding:140px 10%;
+    text-align:center;
+}
+
+.section h1{
+    margin-bottom:25px;
+    color:#e07a5f;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:900px){
+
+    .hero-container{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .hero-right{
+        margin-top:40px;
+    }
+
+    nav ul{
+        display:none;
+    }
+}
+/* ================= CONTACT SECTION ================= */
+
+.contact-section{
+    padding:160px 10% 100px;
+    min-height:100vh;
+    background:linear-gradient(to right,#fff6f2,#ffe8df);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.contact-container{
+    max-width:600px;
+    width:100%;
+    text-align:center;
+}
+
+.contact-container h1{
+    font-size:36px;
+    margin-bottom:50px;
+    color:#e07a5f;
+}
+
+.contact-card{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    margin-bottom:25px;
+    box-shadow:0 15px 40px rgba(224,122,95,0.15);
+    transition:0.3s;
+}
+
+.contact-card:hover{
+    transform:translateY(-6px);
+}
+
+.contact-card p{
+    font-size:18px;
+    margin-bottom:10px;
+    color:#555;
+}
+
+.contact-card a{
+    text-decoration:none;
+    color:#e07a5f;
+    font-weight:500;
+    font-size:16px;
+    transition:0.3s;
+}
+
+.contact-card a:hover{
+    color:#c8563c;
+}

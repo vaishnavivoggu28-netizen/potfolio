@@ -1,0 +1,11 @@
+.menu-item {
+    display: flex;          
+    align-items: center;     
+    gap: 20px;               
+}
+
+.menu-card {
+    background-color: #f0f8ff; 
+    padding: 10px;
+    border-radius: 8px;
+}

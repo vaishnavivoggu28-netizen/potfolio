@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>PassPort Application form</title>
+        <link rel = "stylesheet" href="style.css">
+    </head>
+    <body>
+        <form>
+            <h2> Student Admission Form</h2>
+            <fieldsert>
+                <legend>Personal Details</legend>
+                <label> Full Name</label><br>
+                <input type = "text" autofocus placeholder = "Enter full name" required>
+
+                <label> Date Of Birth</label><br>
+                <input type="date">
+                
+                <label>Gender</label><br>
+                <input type="radio" name = "gender"> Female
+                <input type= "radio" name = "gender" > Male
+                <input type = "radio" name = "gender">Other<br>
+
+                <label>Martial Status</label><br>
+                <select required>
+                <option value = "">select</option>
+                <option>Married</option>
+                <option>Unmarried</option><br>
+                </select>
+
+            </fieldsert>
+
+            <fieldset>
+                <legend>Contact Details</legend>
+
+                <label>Email</label><br>
+                <input type = "email" placeholder="Enter email" required><br>
+
+                <label>Mobile Number</label><br>
+                <input type = "tel" pattern="[0 -9](10)" placeholder="Enter 10 digit no"  required ><br>
+
+                <label>Address</label><br>
+                
+            </fieldset>
+
+            <fieldset>
+                <legend>PassPort Details</legend>
+                <label>Type of Application</label><br>
+                <input type="radio" name = "application_type"> New PassPort
+                <input type= "radio" name = "application_type" > Reissuse
+
+                <label>PassPort Booklet Type</label>
+                <input type = "checkbox" name ="booklet" value ="36 Pages"> 36 Pages
+                <input type = "checkbox" name = "booklet" value ="60 Pages"> 60 Pages<br>
+
+                <label>Upload Proof</label> <br>
+                <input type ="file">
+            </fieldset>
+            <fieldset>
+                <legend>Declaration</legend><br>
+                <input type="checkbox" name = "declare" required> I hereby declare that the information given is true.<br>
+            </fieldset>
+         <button>Submit</button>
+         <button>Cancel</button>
+        </form>
+    </body>
+</html>
